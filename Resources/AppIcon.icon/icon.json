@@ -1,0 +1,19 @@
+{
+  "fill": {
+    "linear-gradient": ["display-p3:0.68,0.49,0.96,1", "display-p3:0.22,0.10,0.48,1"],
+    "orientation": {"start":{"x":0.16,"y":0.01},"stop":{"x":0.78,"y":0.98}}
+  },
+  "groups": [
+    {
+      "layers": [{"image-name":"Blossom.svg","name":"Blossom"}],
+      "shadow":{"kind":"neutral","opacity":0.4},
+      "translucency":{"enabled":true,"value":0.82}
+    },
+    {
+      "layers": [{"image-name":"Petal.svg","name":"Falling petal"}],
+      "shadow":{"kind":"neutral","opacity":0.5},
+      "translucency":{"enabled":true,"value":0.88}
+    }
+  ],
+  "supported-platforms":{"squares":"shared"}
+}
